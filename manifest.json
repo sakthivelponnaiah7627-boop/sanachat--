@@ -1,0 +1,50 @@
+{
+  "name": "SANA CHAT - Your Private Universe",
+  "short_name": "SANA CHAT",
+  "description": "A private chat application for two people. Share messages, photos, and voice notes securely.",
+  "start_url": "/sanachating/",
+  "scope": "/sanachating/",
+  "display": "fullscreen",
+  "orientation": "portrait-primary",
+  "background_color": "#070714",
+  "theme_color": "#6f3ff0",
+  "categories": [
+    "communication",
+    "productivity"
+  ],
+  "prefer_related_applications": false,
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "screenshot.png",
+      "sizes": "540x720",
+      "type": "image/png",
+      "form_factor": "narrow"
+    }
+  ]
+}
